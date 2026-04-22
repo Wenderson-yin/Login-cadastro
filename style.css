@@ -18,7 +18,7 @@ body{
 }
 .form-user{
     width: 80%;
-    max-width: 32rem;
+    max-width: 33rem;
     background-color: #fff;
     padding: 1em;
     border-left: 8px solid rgba(39, 71, 129);
@@ -87,4 +87,5 @@ body{
     text-align: right;
     text-decoration: none;
     color: #3b68b7;
+    gap: 6px;
 }
