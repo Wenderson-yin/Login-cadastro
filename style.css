@@ -85,4 +85,6 @@ body{
     font-size: .85rem;
     flex-grow: 1;
     text-align: right;
+    text-decoration: none;
+    color: #3b68b7;
 }
